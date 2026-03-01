@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Word Parade
+Name[sv]=Ordparaden
+GenericName=Word Parade
+Comment=Word sequencing and articulation practice for CAS
+Comment[sv]=Ordsekvensering och artikulationsträning för CAS
+Exec=ordparaden
+Icon=se.danielnylander.ordparaden
+Terminal=false
+Categories=GNOME;GTK;Education;Accessibility;Autismappar
+Keywords=autism;dyspraxia;speech;therapy;accessibility;children;
+Keywords[sv]=autism;dyspraxi;tal;terapi;tillgänglighet;barn;
